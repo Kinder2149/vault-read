@@ -7,6 +7,8 @@ Ce fichier ne contient aucune décision : il ne fait que renvoyer.
 Dernier état connu : **384 vérifications automatiques passent** (2026-10-05, branche `feature/catalogue-api`, pas encore fusionnée dans `main`).
 Pas encore publié : `versionCode` 1, `versionName` « 1.0 ».
 
+## 2026-11-24 — Mise à plat (v7.7, lot 2) : statut unique En pause
+
 ## Tranches de construction (§8)
 
 - **2026-08-20** — Tranches 0 à 8 : squelette, sources, base locale, sauvegarde,

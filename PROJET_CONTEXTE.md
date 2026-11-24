@@ -3,10 +3,10 @@
 ## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
-STATUT DU PROJET : En développement
+STATUT DU PROJET : En pause
 MISSION : Construction (tranches 0 à 8) — Close
 MISSION : Corrections d'usage (tranches 9 à 32) — Close
-MISSION : Branchement au service de catalogue (travail de la branche feature/catalogue-api, déjà fusionné dans main) — En implémentation
+MISSION : Branchement au service de catalogue — Close (travail déjà fusionné dans main, clôture validée par Kinder le 2026-11-24)
 IDÉES PARQUÉES :
   - Publication Play Store (clé de signature, version, page de confidentialité)
   - Scan d'un vrai code-barres à vérifier sur téléphone
