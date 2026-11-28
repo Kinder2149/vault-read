@@ -7,6 +7,9 @@ Ce fichier ne contient aucune décision : il ne fait que renvoyer.
 Dernier état connu : **384 vérifications automatiques passent** (2026-10-05, branche `feature/catalogue-api`, pas encore fusionnée dans `main`).
 Pas encore publié : `versionCode` 1, `versionName` « 1.0 ».
 
+## 2026-11-28 — Statuts à jour (chantier final, étape 1)
+- Idée parquée « Publication Play Store » : ne dit plus que ce n'est pas publié ; reste l'accès à la production (test fermé constaté dans la Play Console). Ligne « Publié » ajoutée en section 0.
+
 ## 2026-11-24 — Mise à plat (v7.7, lot 2) : statut unique En pause
 
 ## Tranches de construction (§8)

@@ -8,7 +8,7 @@ MISSION : Construction (tranches 0 à 8) — Close
 MISSION : Corrections d'usage (tranches 9 à 32) — Close
 MISSION : Branchement au service de catalogue — Close (travail déjà fusionné dans main, clôture validée par Kinder le 2026-11-24)
 IDÉES PARQUÉES :
-  - Publication Play Store (clé de signature, version, page de confidentialité)
+  - Accès à la production Play Store (l'application est déjà en test fermé, constat du 2026-11-28)
   - Scan d'un vrai code-barres à vérifier sur téléphone
   - Historique des lectures antérieures
   - Branche `archive/vault-read-sagas-2026-09` (en ligne, 9 enregistrements du 26/09 jamais fusionnés : regroupement des résultats par saga, numéros de tome, intégrales rattachées, APK de test automatique) : à relire à la prochaine mission pour reprendre ce qui sert encore
@@ -35,6 +35,8 @@ IDÉES PARQUÉES :
 ---
 
 ## 0. L'application en une phrase
+
+**Publié : test fermé** (dernière mise à jour le 08/10/2026 ; Play Console, constat du 2026-11-28)
 
 Application **React mono-page, 100 % locale et hors-serveur**, empaquetée en
 **application Android via Capacitor**, qui interroge directement depuis le
