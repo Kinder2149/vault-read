@@ -36,7 +36,7 @@ IDÉES PARQUÉES :
 
 ## 0. L'application en une phrase
 
-**Publié : test fermé** (dernière mise à jour le 08/10/2026 ; Play Console, constat du 2026-11-28)
+**Publié : test fermé depuis le 20/09/2026** (dernière mise à jour le 20/09/2026 ; Play Console, constat du 2026-11-28)
 
 Application **React mono-page, 100 % locale et hors-serveur**, empaquetée en
 **application Android via Capacitor**, qui interroge directement depuis le
