@@ -8,10 +8,10 @@ MISSION : Construction (tranches 0 à 8) — Close
 MISSION : Corrections d'usage (tranches 9 à 32) — Close
 MISSION : Branchement au service de catalogue — Close (travail déjà fusionné dans main, clôture validée par Kinder le 2026-11-24)
 IDÉES PARQUÉES :
-  - Accès à la production Play Store (l'application est déjà en test fermé, constat du 2026-11-28)
-  - Scan d'un vrai code-barres à vérifier sur téléphone
+  - [À faire] Accès à la production Play Store (l'application est déjà en test fermé, constat du 2026-11-28)
+  - [À faire] Scan d'un vrai code-barres à vérifier sur téléphone
   - Historique des lectures antérieures
-  - Branche `archive/vault-read-sagas-2026-09` (en ligne, 9 enregistrements du 26/09 jamais fusionnés : regroupement des résultats par saga, numéros de tome, intégrales rattachées, APK de test automatique) : à relire à la prochaine mission pour reprendre ce qui sert encore
+  - [À faire] Branche `archive/vault-read-sagas-2026-09` (en ligne, 9 enregistrements du 26/09 jamais fusionnés : regroupement des résultats par saga, numéros de tome, intégrales rattachées, APK de test automatique) : à relire à la prochaine mission pour reprendre ce qui sert encore
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
 
